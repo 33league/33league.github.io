@@ -128,6 +128,8 @@ ${cta(pre, "Want This for Your Business?", "Tell us where you are stuck. On a fr
 ${footer(pre)}`;
 }
 
+const LIVE = [["Loudmouth","loudmouth.in","loudmouth"],["The Little Black Bow","thelittleblackbow.com","thelittleb"],["Hunger Nuts","hungernuts.com","hungernuts"],["HOKU! Olive Oils","hokuworld.com","hokuworld"],["Muse Foods","musefoods.in","musefoods"],["Stree Swasthya","streeswasthya.com","streeswast"],["Film/Art Gallery","filmartgallery.com","filmartgal"],["Nazareth Store","nazarethstore.com","nazarethst"],["Qbands","qbands.co","qbands"],["Book Port","mybookport.com","bookport"],["Siya by Star","siyastar.com","siyabystar"],["Zisthi","zisthi.com","zisthi"],["Stosi","stosi.in","stosi"],["White Chalk","whitechalkclothing.com","whitechalk"],["G1 Athlete","g1paintball.com","g1athlete"],["Leafoberryy","leafoberryyskincare.com","leafoberry"],["Aleena","shopaleena.com","aleena"],["Oceanus Study Abroad","oceanusstudyabroad.com","oceanus"],["Provifi","provifi.in","provifi"]];
+const liveSection = (pre) => `<section id="live-sites" style="padding-top:24px"><div class="wrap"><div class="reveal"><span class="eyebrow accent">Live sites</span><h2 class="display" style="margin-top:12px">Stores and Sites, Live Right Now</h2><p class="lede" style="margin-top:14px">Shopify, Framer and Webflow builds you can open and click through today.</p></div><div class="live-grid">${LIVE.map(([n, u, k]) => `<a class="live-card reveal" href="https://${u}" target="_blank" rel="noopener"><div class="live-shot"><img src="${pre}assets/img/live/${k}.jpg" alt="${esc(n)} website" width="800" height="500" loading="lazy" decoding="async"></div><div class="live-meta"><b>${esc(n)}</b><span>${esc(u)} ↗</span></div></a>`).join("")}</div></div></section>`;
 function workPage() {
   const pre = "";
   const quotes = ["alterhub", "angooti", "wood-brick-studio"].map((s) => bySlug[s]);
@@ -137,12 +139,13 @@ ${header(pre)}
 <section class="page-head"><div class="wrap">
  <span class="eyebrow accent">Selected work</span><h1 class="display">Results Our Clients Can Count</h1><hr class="rule">
  <p class="lede">From a café’s first logo to a game launch in 220 countries. Each case shows the problem the owner had, what we did, and what it did for the business. Jump to what you need:</p>
- <nav class="filters" aria-label="Jump to a section">${groups.map((g) => `<a class="jump" href="#${g.id}">${esc(g.eyebrow)}</a>`).join("")}</nav>
+ <nav class="filters" aria-label="Jump to a section">${groups.map((g) => `<a class="jump" href="#${g.id}">${esc(g.eyebrow)}</a>`).join("")}<a class="jump" href="#live-sites">Live sites</a></nav>
 </div></section>
 ${groups.map((g, i) => `<section id="${g.id}" class="work-group" style="padding-top:${i ? "24px" : "0"}"><div class="wrap"><div class="reveal"><span class="eyebrow accent">${esc(g.eyebrow)}</span><h2 class="display" style="margin-top:12px">${esc(g.heading)}</h2><p class="lede" style="margin-top:14px">${esc(g.text)}</p></div><div class="grid-3">
 ${g.slugs.map((s) => card(bySlug[s], pre)).join("\n")}
 ${g.id === "content" ? cases.more.map((m) => `<article class="work-card reveal"><div class="work-visual"><div class="orb ${m.orb}"></div></div><div class="work-body"><span class="work-meta">${esc(m.sector)}</span><h3>${esc(m.client)}</h3><p>${esc(m.text)}</p><span class="tags">${esc(m.tags)}</span></div></article>`).join("\n") : ""}
 </div></div></section>`).join("\n")}
+${liveSection(pre)}
 <section style="padding-top:0"><div class="wrap"><div class="reveal"><span class="eyebrow accent">In their words</span><h2 class="display" style="margin-top:12px">What Our Clients Say</h2></div><div class="grid-3">
 ${quotes.map((c) => `<figure class="quote glass reveal"><blockquote>“${esc(c.quote.text)}”</blockquote><figcaption>${esc(c.quote.by)}<span><a class="link-arrow" href="case-studies/${c.slug}.html">Read the case study ${arrow}</a></span></figcaption></figure>`).join("\n")}
 </div></div></section>

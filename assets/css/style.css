@@ -173,6 +173,7 @@ header.site.scrolled { background: rgba(5,7,13,0.72); backdrop-filter: blur(14px
 
 /* Stats */
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin-top: 56px; }
+.stats-3 { grid-template-columns: repeat(3, 1fr); }
 .stat { background: var(--bg-2); padding: 38px 26px; }
 .stat b { display: block; font-family: var(--serif); font-weight: 500; font-size: clamp(40px, 5vw, 58px); line-height: 1; }
 .stat span { color: var(--muted); font-size: 14px; display: block; margin-top: 10px; }
@@ -210,6 +211,7 @@ header.site.scrolled { background: rgba(5,7,13,0.72); backdrop-filter: blur(14px
 
 /* Process */
 .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 52px; counter-reset: s; }
+.steps-5 { grid-template-columns: repeat(5, 1fr); gap: 18px; }
 .step { padding: 30px 24px; border-top: 1px solid var(--line-2); position: relative; }
 .step::before { counter-increment: s; content: "0" counter(s); font-family: var(--serif); font-size: 44px; color: var(--accent); opacity: 0.9; display: block; line-height: 1; margin-bottom: 18px; }
 .step p { color: var(--muted); font-size: 14.5px; margin-top: 8px; }
@@ -495,3 +497,15 @@ footer.site { border-top: 1px solid var(--line); padding: 70px 0 40px; backgroun
 .hero-proof b { color: var(--text); font-weight: 600; }
 .chapter .card .ask { display: block; font-family: var(--serif); font-size: clamp(20px, 2.2vw, 24px); color: var(--accent); margin: 10px 0 6px; }
 @media (max-width: 620px) { .hero-proof span:not(.sep) { display: block; } .hero-proof .sep { display: none; } .hero-proof { font-size: 12.5px; line-height: 1.6; } }
+
+/* Live sites grid (work.html) */
+.live-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 44px; }
+.live-card { display: block; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: var(--bg-2); transition: transform .25s ease, border-color .25s ease; }
+.live-card:hover { transform: translateY(-4px); border-color: var(--line-2); }
+.live-shot { aspect-ratio: 16 / 10; overflow: hidden; }
+.live-shot img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+.live-meta { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; }
+.live-meta b { font-weight: 600; font-size: 15px; }
+.live-meta span { color: var(--muted); font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 1000px) { .live-grid { grid-template-columns: repeat(2, 1fr); } .steps-5 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .live-grid { grid-template-columns: 1fr; } .steps-5, .stats-3 { grid-template-columns: 1fr; } }

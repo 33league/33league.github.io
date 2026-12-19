@@ -11,16 +11,16 @@ module.exports = [
     client: "AlterHub",
     cats: "growth brand",
     sector: "Doorstep service · Hyderabad",
-    title: "201 paid orders before their website even went live",
-    summary: "A WhatsApp-first Meta Ads system that turned chats into 201 paid orders while the client's website was still being built.",
-    card: { value: "201", label: "paid orders from ₹48.5K ad spend" },
+    title: "313 paid orders before their website even went live",
+    summary: "A WhatsApp-first Meta Ads system that turned chats into 313 paid orders while the client's website was still being built.",
+    card: { value: "313", label: "paid orders from ₹61.8K ad spend" },
     services: ["Meta Ads", "Click-to-WhatsApp", "Ad creative", "Order tracking", "Organic social"],
-    period: "Aug to Oct 2026",
+    period: "Aug to Dec 2026",
     stats: [
-      { v: "3,648", l: "WhatsApp conversations" },
-      { v: "₹13.29", l: "average cost per conversation" },
-      { v: "201", l: "paid orders tracked" },
-      { v: "₹1.31L", l: "revenue from ₹48.5K ad spend" }
+      { v: "313", l: "paid orders tracked" },
+      { v: "₹2.31L", l: "revenue tracked" },
+      { v: "₹61.8K", l: "total ad spend" },
+      { v: "₹86", l: "cost per new customer, down from ₹410" }
     ],
     problem: "AlterHub had everything ready to operate: the setup, the infrastructure and a team of skilled tailors. But their custom website, built by a separate development team, had been delayed for six to eight months. Every month they were paying for staff and setup with no way to bring in customers.",
     approach: [
@@ -33,7 +33,8 @@ module.exports = [
     result: "AlterHub started earning while the website was still in development. They now use this live sales data in their investor pitch, while their website and Android and iOS apps are still being built.",
     results: [
       "Cost per chat down 74%, from ₹35.68 in the July test to ₹9.43",
-      "Cost per new-customer order down 66%, from ₹410 to ₹139",
+      "Cost per new customer down 79%, from ₹410 to ₹86",
+      "An n8n workflow now replies to every ad enquiry on WhatsApp and follows up. In November, ₹4,500 of ads brought in ₹75,000 in orders",
       "New-customer conversion doubled, from 3.39% to 6.78%",
       "Chat-to-order conversion reached 8.70% in October, including repeat orders",
       "Best ad: a shirt-fit video that brought in 677 chats at ₹5.58 each",
