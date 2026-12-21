@@ -4,7 +4,7 @@
 */
 window.SITE = {
   email: "33league.official@gmail.com",
-  whatsapp: "",
+  whatsapp: "919962817104",
   whatsappText: "Hi 33 League, I'd like to talk about my brand.",
   booking: "",
   instagram: "",
